@@ -40,7 +40,7 @@ jobs:
           # ephemeral runners on one host cannot collide.
           python -m venv "$RUNNER_TEMP/sca-venv"
           "$RUNNER_TEMP/sca-venv/bin/python" -m pip install --upgrade pip
-          "$RUNNER_TEMP/sca-venv/bin/python" -m pip install aollivierre-sca==0.2.15
+          "$RUNNER_TEMP/sca-venv/bin/python" -m pip install aollivierre-sca==0.2.16
           echo "$RUNNER_TEMP/sca-venv/bin" >> "$GITHUB_PATH"
 
       - name: Report non-ASCII in other source (advisory, never fails)
